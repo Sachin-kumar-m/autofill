@@ -21,7 +21,7 @@ A Manifest V3 Chrome extension that scans a job application page, fills every fi
 
 It never submits the form for you, never touches password fields, and cannot attach files (browsers block that), so resume uploads are always highlighted.
 
-## Edit your details and texts
+## Edit your details and texts something test
 
 | What                                                                                  | Where                                                                 |
 | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
