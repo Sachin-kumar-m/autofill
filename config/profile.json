@@ -1,0 +1,31 @@
+{
+  "firstName": "",
+  "lastName": "",
+  "fullName": "",
+  "email": "",
+  "phone": "",
+  "addressLine1": "",
+  "city": "",
+  "state": "",
+  "postalCode": "",
+  "country": "",
+  "linkedin": "",
+  "github": "",
+  "website": "",
+  "currentCompany": "",
+  "currentTitle": "",
+  "totalExperienceYears": "",
+  "currentCtc": "",
+  "expectedCtc": "",
+  "noticePeriod": "",
+  "highestDegree": "",
+  "university": "",
+  "graduationYear": "",
+  "workAuthorization": "",
+  "requiresSponsorship": "",
+  "willingToRelocate": "",
+  "customAnswers": {
+    "why do you want to work here": "",
+    "salary expectations": ""
+  }
+}

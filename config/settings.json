@@ -1,0 +1,35 @@
+{
+  "confidence": {
+    "highThreshold": 0.75,
+    "mediumThreshold": 0.5,
+    "minCandidateScore": 0.25,
+    "ambiguityMargin": 0.3,
+    "ambiguityFloor": 0.6,
+    "negativeKeywordFactor": 0.45,
+    "valueMismatchCap": 0.35,
+    "noOptionCap": 0.4
+  },
+  "weights": {
+    "autocomplete": 0.97,
+    "label": 0.9,
+    "ariaLabel": 0.85,
+    "nameId": 0.65,
+    "placeholder": 0.55,
+    "inputType": 0.45,
+    "nearbyText": 0.3
+  },
+  "behavior": {
+    "overwriteExisting": false,
+    "fillMediumConfidence": true,
+    "fillLowConfidence": false,
+    "includeHiddenFields": false,
+    "clearHighlightOnEdit": true,
+    "scrollToFirstAttention": true,
+    "toastDurationMs": 7000
+  },
+  "highlight": {
+    "low": { "outline": "3px solid #d93025", "background": "rgba(217, 48, 37, 0.10)" },
+    "medium": { "outline": "2px dashed #f29900", "background": "rgba(242, 153, 0, 0.10)" },
+    "high": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "job-application-autofill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension (Manifest V3) that fills job application forms from your saved profile.",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\"",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "validate": "node scripts/validate.js",
+    "package": "node scripts/package.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0",
+    "jsdom": "^24.0.0",
+    "prettier": "^3.0.0"
+  }
+}

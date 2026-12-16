@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Job Application Autofill</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1 data-msg="extensionName">Job Application Autofill</h1>
+        <button type="button" id="open-options" class="link" data-msg="popup.optionsLink">Edit my details</button>
+      </header>
+
+      <p id="profile-warning" class="notice" hidden></p>
+
+      <div class="actions">
+        <button type="button" id="fill" class="primary" data-msg="popup.fillButton">Fill form</button>
+        <button type="button" id="scan" data-msg="popup.scanButton">Scan page</button>
+        <button type="button" id="clear" data-msg="popup.clearButton">Clear highlights</button>
+      </div>
+
+      <p id="status" role="status" aria-live="polite"></p>
+
+      <section id="results" hidden>
+        <p id="summary" class="summary"></p>
+        <p id="required" class="required"></p>
+
+        <h2 id="attention-heading" data-msg="popup.attentionHeading">Fields that need you</h2>
+        <ul id="attention-list" class="fields"></ul>
+
+        <label class="toggle">
+          <input type="checkbox" id="debug" />
+          <span data-msg="popup.debugToggle">Show scoring details</span>
+        </label>
+        <ul id="debug-list" class="fields debug" hidden></ul>
+      </section>
+    </main>
+
+    <script src="../shared/text-utils.js"></script>
+    <script src="../shared/constants.js"></script>
+    <script src="../shared/storage.js"></script>
+    <script src="../shared/config-loader.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

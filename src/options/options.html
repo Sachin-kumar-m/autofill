@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Job Application Autofill · Your details</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1 data-msg="options.title">Your details</h1>
+      <p data-msg="options.intro" class="lead"></p>
+
+      <section>
+        <h2 data-msg="options.profileHeading">Profile</h2>
+        <div id="profile-fields" class="grid"></div>
+      </section>
+
+      <section>
+        <h2 data-msg="options.customHeading">Custom answers</h2>
+        <p data-msg="options.customIntro" class="hint"></p>
+        <div id="custom-rows"></div>
+        <button type="button" id="add-custom" class="secondary" data-msg="options.addCustom">Add answer</button>
+      </section>
+
+      <section>
+        <h2 data-msg="options.learnedHeading">Remembered field mappings</h2>
+        <p data-msg="options.learnedIntro" class="hint"></p>
+        <ul id="learned-list" class="learned"></ul>
+      </section>
+
+      <footer>
+        <button type="button" id="save" class="primary" data-msg="options.save">Save changes</button>
+        <button type="button" id="export" class="secondary" data-msg="options.export">Export JSON</button>
+        <button type="button" id="import" class="secondary" data-msg="options.import">Import JSON</button>
+        <button type="button" id="reset" class="danger" data-msg="options.reset">Reset to config defaults</button>
+        <input type="file" id="import-file" accept="application/json,.json" hidden />
+        <p id="status" role="status" aria-live="polite"></p>
+      </footer>
+    </main>
+
+    <script src="../shared/text-utils.js"></script>
+    <script src="../shared/constants.js"></script>
+    <script src="../shared/storage.js"></script>
+    <script src="../shared/config-loader.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

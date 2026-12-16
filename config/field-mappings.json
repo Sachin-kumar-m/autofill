@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "fields": {
+    "firstName": {
+      "keywords": ["first name", "given name", "forename", "fname"],
+      "negativeKeywords": ["company", "employer", "reference", "manager"],
+      "autocomplete": ["given-name"]
+    },
+    "lastName": {
+      "keywords": ["last name", "surname", "family name", "lname"],
+      "negativeKeywords": ["company", "employer", "reference", "manager"],
+      "autocomplete": ["family-name"]
+    },
+    "fullName": {
+      "keywords": ["full name", "name", "your name", "legal name", "candidate name", "applicant name"],
+      "negativeKeywords": [
+        "first",
+        "last",
+        "given",
+        "family",
+        "sur",
+        "middle",
+        "company",
+        "employer",
+        "school",
+        "university",
+        "college",
+        "institution",
+        "reference",
+        "manager",
+        "user",
+        "file",
+        "preferred",
+        "nick",
+        "referrer"
+      ],
+      "autocomplete": ["name"]
+    },
+    "email": {
+      "keywords": ["email", "e mail", "email address", "mail id", "email id"],
+      "negativeKeywords": [
+        "confirm",
+        "verify",
+        "re enter",
+        "reenter",
+        "retype",
+        "alternate",
+        "alternative",
+        "secondary",
+        "recruiter",
+        "referral",
+        "manager"
+      ],
+      "autocomplete": ["email"],
+      "inputTypes": ["email"],
+      "typeWeight": 0.8
+    },
+    "confirmEmail": {
+      "keywords": [
+        "confirm email",
+        "verify email",
+        "re enter email",
+        "reenter email",
+        "retype email",
+        "email confirmation"
+      ],
+      "negativeKeywords": [],
+      "valueFrom": "email"
+    },
+    "phone": {
+      "keywords": [
+        "phone",
+        "phone number",
+        "mobile",
+        "mobile number",
+        "cell",
+        "cell phone",
+        "contact number",
+        "telephone",
+        "tel"
+      ],
+      "negativeKeywords": [
+        "alternate",
+        "alternative",
+        "secondary",
+        "emergency",
+        "reference",
+        "manager",
+        "country code",
+        "extension"
+      ],
+      "autocomplete": ["tel", "tel-national"],
+      "inputTypes": ["tel"],
+      "typeWeight": 0.8
+    },
+    "addressLine1": {
+      "keywords": ["address", "address line 1", "street address", "street", "address 1"],
+      "negativeKeywords": ["email", "mail", "ip", "web", "line 2", "address 2", "linkedin"],
+      "autocomplete": ["address-line1", "street-address"]
+    },
+    "city": {
+      "keywords": ["city", "town", "current location", "location", "current city"],
+      "negativeKeywords": ["country", "state", "preferred", "relocat", "office"],
+      "autocomplete": ["address-level2"]
+    },
+    "state": {
+      "keywords": ["state", "province", "region", "state province"],
+      "negativeKeywords": ["country", "statement", "united", "employment", "status"],
+      "autocomplete": ["address-level1"]
+    },
+    "postalCode": {
+      "keywords": ["postal code", "zip", "zip code", "pin code", "pincode", "postcode"],
+      "negativeKeywords": [],
+      "autocomplete": ["postal-code"]
+    },
+    "country": {
+      "keywords": ["country", "nation", "country region", "country of residence"],
+      "negativeKeywords": ["code", "citizenship", "birth", "authorized", "authorised"],
+      "autocomplete": ["country", "country-name"]
+    },
+    "linkedin": {
+      "keywords": ["linkedin", "linked in", "linkedin profile", "linkedin url"],
+      "negativeKeywords": [],
+      "inputTypes": ["url"],
+      "typeWeight": 0.15
+    },
+    "github": {
+      "keywords": ["github", "git hub", "github profile", "github url"],
+      "negativeKeywords": [],
+      "inputTypes": ["url"],
+      "typeWeight": 0.15
+    },
+    "website": {
+      "keywords": [
+        "website",
+        "portfolio",
+        "personal website",
+        "personal site",
+        "web site",
+        "portfolio url",
+        "homepage",
+        "other website"
+      ],
+      "negativeKeywords": ["company website", "employer", "linkedin", "github"],
+      "autocomplete": ["url"],
+      "inputTypes": ["url"],
+      "typeWeight": 0.15
+    },
+    "currentCompany": {
+      "keywords": [
+        "current company",
+        "current employer",
+        "present company",
+        "company",
+        "employer",
+        "organization",
+        "organisation",
+        "company name"
+      ],
+      "negativeKeywords": ["previous", "former", "reference", "website", "address", "email", "phone"],
+      "autocomplete": ["organization"]
+    },
+    "currentTitle": {
+      "keywords": [
+        "current title",
+        "current job title",
+        "job title",
+        "current role",
+        "designation",
+        "current position",
+        "position title"
+      ],
+      "negativeKeywords": ["desired", "applying", "previous", "former", "reference", "manager"],
+      "autocomplete": ["organization-title"]
+    },
+    "totalExperienceYears": {
+      "keywords": [
+        "total experience",
+        "years of experience",
+        "total years of experience",
+        "work experience years",
+        "experience in years",
+        "overall experience"
+      ],
+      "negativeKeywords": ["describe", "relevant skills"]
+    },
+    "currentCtc": {
+      "keywords": [
+        "current ctc",
+        "current salary",
+        "current compensation",
+        "present ctc",
+        "current annual salary",
+        "current fixed",
+        "current package"
+      ],
+      "negativeKeywords": ["expected", "desired"]
+    },
+    "expectedCtc": {
+      "keywords": [
+        "expected ctc",
+        "expected salary",
+        "desired salary",
+        "salary expectation",
+        "expected compensation",
+        "desired compensation",
+        "expected package"
+      ],
+      "negativeKeywords": ["current"]
+    },
+    "noticePeriod": {
+      "keywords": [
+        "notice period",
+        "notice",
+        "days to join",
+        "availability to join",
+        "how soon can you join",
+        "joining time"
+      ],
+      "negativeKeywords": []
+    },
+    "highestDegree": {
+      "keywords": [
+        "highest degree",
+        "degree",
+        "highest qualification",
+        "education level",
+        "qualification",
+        "level of education"
+      ],
+      "negativeKeywords": ["university", "school", "college", "year", "date", "field of study"]
+    },
+    "university": {
+      "keywords": ["university", "college", "school", "institution", "institute", "school name"],
+      "negativeKeywords": ["year", "date", "degree", "high school"]
+    },
+    "graduationYear": {
+      "keywords": [
+        "graduation year",
+        "year of graduation",
+        "passing year",
+        "year of passing",
+        "graduation date",
+        "end year"
+      ],
+      "negativeKeywords": ["start", "birth"]
+    },
+    "workAuthorization": {
+      "keywords": [
+        "authorized to work",
+        "authorised to work",
+        "legally authorized",
+        "work authorization",
+        "eligible to work",
+        "right to work",
+        "work permit"
+      ],
+      "negativeKeywords": ["sponsorship", "sponsor", "visa sponsorship"]
+    },
+    "requiresSponsorship": {
+      "keywords": [
+        "require sponsorship",
+        "visa sponsorship",
+        "need sponsorship",
+        "sponsorship",
+        "require visa",
+        "immigration sponsorship"
+      ],
+      "negativeKeywords": []
+    },
+    "willingToRelocate": {
+      "keywords": ["willing to relocate", "open to relocation", "relocate", "relocation"],
+      "negativeKeywords": []
+    }
+  },
+  "optionSynonyms": [
+    ["yes", "y", "true", "i am", "i do", "i have"],
+    ["no", "n", "false", "i am not", "i do not", "i dont"],
+    ["india", "in", "ind", "republic of india", "bharat"],
+    ["united states", "united states of america", "usa", "us", "u s", "u s a"],
+    ["united kingdom", "uk", "u k", "great britain", "gb"],
+    ["bengaluru", "bangalore"],
+    ["mumbai", "bombay"],
+    ["chennai", "madras"],
+    ["gurugram", "gurgaon"],
+    ["bachelors", "bachelor", "bachelors degree", "bachelor s degree", "b e", "b tech", "btech", "be"],
+    ["masters", "master", "masters degree", "master s degree", "m e", "m tech", "mtech", "ms"]
+  ],
+  "sites": {
+    "example.com": {
+      "fieldOverrides": {
+        "#example-selector": "email"
+      }
+    }
+  }
+}
