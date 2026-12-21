@@ -1,4 +1,7 @@
 node_modules/
 dist/
+.env
+.env.*
+!.env.example
 .DS_Store
 # Your real details: keep config/profile.json empty in git and use the options page instead.
