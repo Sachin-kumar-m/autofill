@@ -73,7 +73,7 @@ src/
 assets/icons/
 docs/PRIVACY.md
 tests/             unit tests + jsdom end-to-end test
-scripts/           validate.js (policy checks), package.js (zip for the Web Store)
+scripts/           validate.js, package.js, ship.js (release command), lib/ (version, zip, checks, Web Store client)
 ```
 
 Scripts are plain classic scripts sharing a `JAF` namespace, so there is no build step.
@@ -87,7 +87,18 @@ npm run lint
 npm run format
 npm run validate    # manifest / policy checks
 npm run package     # dist/job-application-autofill-<version>.zip
+npm run ship        # versioned, verified release (see Release)
 ```
+
+## Release
+
+```
+npm run ship -- patch --tag            # checks, version bump, verified zip, git tag
+npm run ship -- patch --tag --publish  # also upload to the Chrome Web Store and submit for review
+npm run ship -- minor --dry-run        # rehearse without changing anything
+```
+
+See [docs/RELEASING.md](docs/RELEASING.md) for the full routine and one-time store setup, and [docs/STORE_LISTING.md](docs/STORE_LISTING.md) for listing text and assets.
 
 ## Known limits
 

@@ -12,10 +12,12 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "validate": "node scripts/validate.js",
-    "package": "node scripts/package.js"
+    "package": "node scripts/package.js",
+    "ship": "node scripts/ship.js"
   },
   "devDependencies": {
     "@eslint/js": "^9.0.0",
+    "archiver": "^7.0.1",
     "eslint": "^9.0.0",
     "globals": "^15.0.0",
     "jsdom": "^24.0.0",
